@@ -14,3 +14,44 @@ HTML/CSS/JavaScriptの勉強用リポジトリ
     - Auto Rename Tag
     - HTML CSS Support
     - LIve Server
+
+## Next.js
+
+Next.jsプロジェクトの開始
+```bash
+npx create-next-app@latest my-next-app
+```
+
+`create-next-app`がNext.jsの公式CLIコマンド
+
+```
+.
+└── my-next-app             # プロジェクトディレクトリ
+    ├── README.md           
+    ├── app                 # アプリケーションファイル
+    ├── eslint.config.mjs   # ESLint設定ファイル
+    ├── next-env.d.ts       # Next.js環境変数定義ファイル
+    ├── next.config.ts      # Next.js設定ファイル
+    ├── node_modules        # Nodeモジュール
+    ├── package-lock.json   # パッケージロックファイル
+    ├── package.json        # パッケージ情報
+    ├── postcss.config.mjs  # PostCSS設定ファイル
+    ├── public              # 静的ファイル
+    └── tsconfig.json       # TypeScript設定ファイル
+```
+
+layout.tsxがページ全体の共通レイアウト、page.tsxがルートページのコンポーネント  
+JSXをUIのコンポーネントとして関数の返り値にして、親要素から呼び出すことでUIをブロックのように組み立てられる  
+コンポーネントは `import HelloWorld from './components/HelloWorld'` と記述して呼び出せる  
+親要素内で以下のようにして配置する
+```
+<div>
+  <HelloWorld message=`挨拶: {message}`/>
+</div
+```
+親要素から子コンポーネントに変数を渡すことができる  
+
+開発用サーバーの実行
+```bash
+npm run dev
+```
