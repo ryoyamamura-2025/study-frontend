@@ -15,7 +15,28 @@ HTML/CSS/JavaScriptの勉強用リポジトリ
     - HTML CSS Support
     - LIve Server
 
-## Next.js
+# React
+参考動画：[世界一簡単なReact講座]](https://www.youtube.com/watch?v=TgU-FT2WdS4)を元に実装
+
+Vite での環境構築
+```
+npm create vite@latest
+npm install react-router-dom # ルーターのインストール
+```
+
+`eslint.config.js`の ruleに以下のように追記
+```json
+...
+    rules: {
+      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],
+      'no-undef': "error", // 未定義のファイル
+      "no-console": "warn", // 定義したけど未使用
+      "react/prop-types": "off" // React特有の型定義（TypeScript使うなら不要）
+    },
+```
+
+
+# Next.js
 
 Next.jsプロジェクトの開始
 ```bash
