@@ -62,33 +62,42 @@ npm install react-router-dom # ルーターのインストール
 
 ### 手順
 1. ページコンポーネントを作成
-- `react-quiz/src/pages/xxxPage.jsx`を作成。`rfc`で雛形を作成
+  - `react-quiz/src/pages/xxxPage.jsx`を作成。`rfc`で雛形を作成
+
 2. ページの切り替え
-- パッケージインストール：`npm install react-router-dom`
-- `react-quiz/src/pages/const.js`を作成しルートパスを設定
-- `App.jsx` にルーティングを設定
+  - パッケージインストール：`npm install react-router-dom`
+  - `react-quiz/src/pages/const.js`を作成しルートパスを設定
+  - `App.jsx` にルーティングを設定
+
 3. TOPページの作成
-- `HomePage.jsx`に`Link`タグの`to`属性でパスを設定
-4. クイズページの作成
-  4-1. クイズデータの用意
-  - `react-quiz/src/data`内に配列で定義
-  4-2. クイズの表示
-  - `react-quiz/src/components/Display`ディレクトリを作成して作業し、`Quiz.jsx`でインポートして表示
-  - PropsでchildrenをDisplayコンポーネントで受け取る
-  4-3. 選択肢のボタンの作成
-  - `react-quiz/src/components/Button`ディレクトリを作成して作業し、`Quiz.jsx`でインポートして表示
-  - `.map()`を利用してループ処理
-  - `onClick`のPorpを渡してクリックイベントを追加
+  - `HomePage.jsx`に`Link`タグの`to`属性でパスを設定
+
+4. クイズページの作成  
+
+    4-1. クイズデータの用意  
+    - `react-quiz/src/data`内に配列で定義
+      
+    4-2. クイズの表示  
+    - `react-quiz/src/components/Display`ディレクトリを作成して作業し、`Quiz.jsx`でインポートして表示
+    - PropsでchildrenをDisplayコンポーネントで受け取る  
+
+    4-3. 選択肢のボタンの作成  
+    - `react-quiz/src/components/Button`ディレクトリを作成して作業し、`Quiz.jsx`でインポートして表示
+    - `.map()`を利用してループ処理
+    - `onClick`のPorpを渡してクリックイベントを追加  
+
 5. 正誤判定ロジック
-- useStateを使って現在のクイズインデックスと回答ログを記録・更新する
-- `setXXXX()`の引数には現在のstateの値が入る
-- `useEffect`で問題数を超えたらページ遷移（副次的効果）→ 結果ページに`useNavigate()`で遷移
-- 問題数の最大値が存在しない場合のエラー回避のための条件付きレンダリング
+  - useStateを使って現在のクイズインデックスと回答ログを記録・更新する
+  - `setXXXX()`の引数には現在のstateの値が入る
+  - `useEffect`で問題数を超えたらページ遷移（副次的効果）→ 結果ページに`useNavigate()`で遷移
+  - 問題数の最大値が存在しない場合のエラー回避のための条件付きレンダリング
+
 6. 結果ページの実装
-- `useLocation()`で`useNavigate()`からstateを受け取る
-- ライブラリの利用（`react-confetti`）
+  - `useLocation()`で`useNavigate()`からstateを受け取る
+  - ライブラリの利用（`react-confetti`）
+
 7. カーテンコール（待機画面）
-- Loadingコンポーネントを最前面に表示し、`useEffect()`とPropsを使って一定時間経過後にコンポーネントを非表示にする
+  - Loadingコンポーネントを最前面に表示し、`useEffect()`とPropsを使って一定時間経過後にコンポーネントを非表示にする
 
 # Next.js
 
