@@ -1,28 +1,23 @@
 const quizData = [
     {
-        question: "test text",
-        options: ["1", "2", "3", "4"],
+        question: "次のうちシンデレラが落としたのは？",
+        options: ["ガラスの靴", "王冠", "イヤリング", "希望"],
         answerIndex: 0
     },
     {
-        question: "test text2",
-        options: ["1", "2", "3", "4"],
+        question: "オーロラ姫が偽って名乗っていた名前は？",
+        options: ["しらゆきひめ", "ブライア・ローズ", "スフィンクス", "オーロ・オーロラ"],
         answerIndex: 1
     },
     {
-        question: "test tex3",
-        options: ["1", "2", "3", "4"],
+        question: "白雪姫が食べたのは？",
+        options: ["🍎", "🍏", "毒🍎", "🍐"],
         answerIndex: 2
     },
     {
-        question: "test text4",
-        options: ["1", "2", "3", "4"],
+        question: "ルフィの夢は？",
+        options: ["カイクオ", "海兵", "世界一の剣豪", "海賊王"],
         answerIndex: 3
-    },
-    {
-        question: "test text5",
-        options: ["1", "2", "3", "4"],
-        answerIndex: 4
     }
 ];
 
